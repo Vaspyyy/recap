@@ -3,7 +3,7 @@ module github.com/Vaspyyy/recap
 go 1.26.0
 
 require (
-	github.com/Vaspyyy/prism v0.10.1
+	github.com/Vaspyyy/prism v1.1.0
 	golang.org/x/term v0.49.0
 )
 
